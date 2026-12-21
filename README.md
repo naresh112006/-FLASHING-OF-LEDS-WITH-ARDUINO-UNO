@@ -59,8 +59,9 @@ void loop()
 
 ## OUTPUT
 
-<img width="606" height="581" alt="image" src="https://github.com/user-attachments/assets/6b48d565-f3c9-4e7f-b757-beb32f7fd2b6" />
-<img width="558" height="745" alt="image" src="https://github.com/user-attachments/assets/7181debf-20fd-4bc0-ad11-dff4260fbfbe" />
+<img width="960" height="582" alt="image" src="https://github.com/user-attachments/assets/df0ab0a6-4adc-40ad-8c58-ccdadce20d8d" />
+
+
 
 
 ## RESULT
