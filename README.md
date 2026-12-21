@@ -57,6 +57,7 @@ void loop()
 ## OUTPUT
 
 <img width="960" height="582" alt="Screenshot 2026-12-21 154650" src="https://github.com/user-attachments/assets/6cb3591e-ebeb-4900-9781-531d3092174c" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-09 at 5 36 15 PM" src="https://github.com/user-attachments/assets/b9e1559a-b0f4-41f3-9f86-6e703f0d3778" />
 
 
 
