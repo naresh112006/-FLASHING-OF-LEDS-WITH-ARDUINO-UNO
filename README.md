@@ -28,23 +28,20 @@ Connect the LED anode to digital pin 13 and cathode to GND through a 220Ω resis
 
 ## PROGRAM
 
-```cpp
+// C++ code
+//
 void setup()
 {
-  pinMode(7, OUTPUT);
-  pinMode(8, OUTPUT);
+  pinMode(LED_BUILTIN, OUTPUT);
 }
 
 void loop()
 {
-  digitalWrite(8, HIGH);
-  digitalWrite(7, LOW);
+  digitalWrite(LED_BUILTIN, HIGH);
   delay(1000); // Wait for 1000 millisecond(s)
-  digitalWrite(8, LOW);
-  digitalWrite(7, HIGH);
+  digitalWrite(LED_BUILTIN, LOW);
   delay(1000); // Wait for 1000 millisecond(s)
 }
-```
 
 ## PROCEDURE
 
