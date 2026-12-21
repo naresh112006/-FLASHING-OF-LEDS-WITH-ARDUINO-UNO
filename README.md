@@ -27,7 +27,6 @@ To interface and blink an LED using Arduino UNO.
 Connect the LED anode to digital pin 13 and cathode to GND through a 220Ω resistor.
 
 ## PROGRAM
-
 // C++ code
 //
 void setup()
@@ -42,7 +41,6 @@ void loop()
   digitalWrite(LED_BUILTIN, LOW);
   delay(1000); // Wait for 1000 millisecond(s)
 }
-
 ## PROCEDURE
 
 1. Connect the LED to Arduino UNO using the specified pin connections.
