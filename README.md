@@ -42,6 +42,7 @@ void loop()
   digitalWrite(LED_BUILTIN, LOW);
   delay(1000); // Wait for 1000 millisecond(s)
 }
+```
 ## PROCEDURE
 
 1. Connect the LED to Arduino UNO using the specified pin connections.
